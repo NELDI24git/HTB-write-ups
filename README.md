@@ -32,6 +32,7 @@ A quick index to the write-ups in this repository. Choose a difficulty below to 
 - [SmartHire](SmartHire.md)
 - [VariaType](VariaType.md)
 - [MakeSense](MakeSense.md)
+- [Bedside](Bedside.md)
 
 ### Hard 
 
