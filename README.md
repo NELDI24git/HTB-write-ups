@@ -20,6 +20,7 @@ A quick index to the write-ups in this repository. Choose a difficulty below to 
 - [WingData](WingData.md)
 - [TwoMillion](TwoMillion.md)
 - [Nexus](Nexus.md)
+- [Connected](Connected.md)
 
 ### Medium 
 
