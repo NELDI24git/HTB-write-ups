@@ -22,6 +22,7 @@ A quick index to the write-ups in this repository. Choose a difficulty below to 
 - [Nexus](Nexus.md)
 - [Connected](Connected.md)
 - [DoubleTake](DoubleTake.md)
+- [Enigma](Enigma.md)
 
 ### Medium 
 
