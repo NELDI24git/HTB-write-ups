@@ -21,6 +21,7 @@ A quick index to the write-ups in this repository. Choose a difficulty below to 
 - [TwoMillion](TwoMillion.md)
 - [Nexus](Nexus.md)
 - [Connected](Connected.md)
+- [DoubleTake](DoubleTake.md)
 
 ### Medium 
 
